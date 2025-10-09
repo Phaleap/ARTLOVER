@@ -38,7 +38,7 @@ const FirstSection = () => {
           backgroundSize: "cover",
           backgroundAttachment: "fixed",
           backgroundImage:
-            "url(https://www.singulart.com/blog/wp-content/uploads/2023/10/Famous-Portrait-Paintings-848x530-1.jpg)"
+            "url(https://cdn.wallpapersafari.com/68/37/ZrLu35.jpg)"
         }}>
 
         <div
